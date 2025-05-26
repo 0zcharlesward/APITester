@@ -1,0 +1,7 @@
+cases:
+  - name: get_example
+    method: GET
+    url: https://httpbin.org/get
+    expect:
+      status: 200
+      contains: url
