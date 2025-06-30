@@ -1,9 +1,11 @@
 import yaml
 import requests
 from .util import load_yaml
+from .schema import validate_suite
 
 def run_suite(path: str) -> bool:
     suite = load_yaml(path)
+    validate_suite(suite)
     all_ok = True
     for case in suite.get('cases', []):
         method = case.get('method', 'GET').upper()
