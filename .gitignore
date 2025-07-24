@@ -1,0 +1,12 @@
+env/
+.pytest_cache/
+dist/
+*.pyc
+build/
+.DS_Store
+venv/
+*.log
+coverage.xml
+node_modules/
+*.egg-info/
+__pycache__/
